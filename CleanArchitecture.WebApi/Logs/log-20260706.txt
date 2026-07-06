@@ -1,0 +1,16 @@
+2026-07-06 14:55:29.512 +03:00 [INF] User profile is available. Using 'C:\Users\Deniz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-06 14:55:30.088 +03:00 [INF] Now listening on: https://localhost:7007
+2026-07-06 14:55:30.090 +03:00 [INF] Now listening on: http://localhost:5013
+2026-07-06 14:55:30.228 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-06 14:55:30.231 +03:00 [INF] Hosting environment: Development
+2026-07-06 14:55:30.233 +03:00 [INF] Content root path: C:\Users\Deniz\OneDrive\Masaüstü\CleanArchitecture\CleanArchitecture.WebApi
+2026-07-06 14:55:40.215 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7007/swagger - null null
+2026-07-06 14:55:40.609 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7007/swagger - 301 0 null 422.365ms
+2026-07-06 14:55:40.635 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7007/swagger/index.html - null null
+2026-07-06 14:55:40.812 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7007/swagger/index.html - 200 null text/html;charset=utf-8 176.3374ms
+2026-07-06 14:55:40.904 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7007/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-06 14:55:40.921 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7007/_framework/aspnetcore-browser-refresh.js - 200 16533 application/javascript; charset=utf-8 17.8115ms
+2026-07-06 14:55:40.925 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7007/_vs/browserLink - null null
+2026-07-06 14:55:41.095 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7007/_vs/browserLink - 200 null text/javascript; charset=UTF-8 169.9907ms
+2026-07-06 14:55:41.361 +03:00 [INF] Request starting HTTP/2 GET https://localhost:7007/swagger/v1/swagger.json - null null
+2026-07-06 14:55:41.458 +03:00 [INF] Request finished HTTP/2 GET https://localhost:7007/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 97.4061ms
